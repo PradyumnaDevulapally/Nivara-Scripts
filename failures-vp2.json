@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-03-09T08:38:59.018Z",
+  "failures": [
+    {
+      "row": 3800,
+      "variantId": "44012297519155",
+      "step": "metafields",
+      "error": {
+        "success": false,
+        "error": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>cloudflare</center>\r\n</body>\r\n</html>\r\n"
+      }
+    }
+  ]
+}

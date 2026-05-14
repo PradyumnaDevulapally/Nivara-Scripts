@@ -1,0 +1,82 @@
+{
+  "failures": [
+    {
+      "row": 390,
+      "variantId": "44228740022323",
+      "step": "price",
+      "error": {
+        "errors": "Not Found"
+      }
+    },
+    {
+      "row": 390,
+      "variantId": "44228740022323",
+      "step": "metafields"
+    },
+    {
+      "row": 391,
+      "variantId": "44228740055091",
+      "step": "price",
+      "error": {
+        "errors": "Not Found"
+      }
+    },
+    {
+      "row": 391,
+      "variantId": "44228740055091",
+      "step": "metafields"
+    },
+    {
+      "row": 392,
+      "variantId": "44228740087859",
+      "step": "price",
+      "error": {
+        "errors": "Not Found"
+      }
+    },
+    {
+      "row": 392,
+      "variantId": "44228740087859",
+      "step": "metafields"
+    },
+    {
+      "row": 393,
+      "variantId": "44228740120627",
+      "step": "price",
+      "error": {
+        "errors": "Not Found"
+      }
+    },
+    {
+      "row": 393,
+      "variantId": "44228740120627",
+      "step": "metafields"
+    },
+    {
+      "row": 394,
+      "variantId": "44228740153395",
+      "step": "price",
+      "error": {
+        "errors": "Not Found"
+      }
+    },
+    {
+      "row": 394,
+      "variantId": "44228740153395",
+      "step": "metafields"
+    },
+    {
+      "row": 395,
+      "variantId": "44228740186163",
+      "step": "price",
+      "error": {
+        "errors": "Not Found"
+      }
+    },
+    {
+      "row": 395,
+      "variantId": "44228740186163",
+      "step": "metafields"
+    }
+  ]
+}
